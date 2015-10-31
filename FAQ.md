@@ -9,4 +9,4 @@ Make sure that you wrote them out correctly. For now, **the capital letters matt
 ####Is this side view only?
 Nope! It'll also work just fine in Front View.
 ####How come you edit/upload things so much?
-I'm dyslexic! I'm not kidding, either. I've just gotten good at catching my mistakes. The squiggly red line that pops up whenever I make a mistake helps too.
+I'm dyslexic! I'm not kidding, either. I've just gotten good at catching my mistakes. The squiggly red line that pops up also helps a lot.
