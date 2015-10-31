@@ -15,8 +15,8 @@ Animated Enemies has several Parameters that control how the plugin behaves, to 
 Animated Enemies allows you to write special note tags in the enemy's note box that give you even more control over the enemies. There are three categories of note tags available:
 
 General Enemies  
-SV Battlers  
-Static Battlers  
+SV Enemies
+Static Enemies  
 
 ###  The Patch
 
