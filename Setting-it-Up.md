@@ -1,0 +1,24 @@
+# Setting it Up
+
+Before we begin, please make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the RAW or the Zip. Thank you.  
+
+* **How to know if you did it right**
+
+Start a battle. If the enemies are bouncing up and down, congratulations! If not, please refer to the top of the page.
+
+* **The Parameters**
+
+
+Animated Enemies has several Parameters that control how the plugin behaves, to understand what each of them do, please refer to the Parameters page.
+
+* **Note Tags**
+
+Animated Enemies allows you to write special note tags in the enemy's note box that give you even more control over the enemies. There are three categories of note tags available:
+
+General Enemies  
+SV Battlers  
+Static Battlers  
+
+* **The Patch**
+
+Animated Enemies also includes a patch to support the popular Yanfly Engine Plugins. It won't break your game if you decide not to use it, but you'll miss out on some of the YEP features.
