@@ -36,7 +36,8 @@ This enemy doesn't use breathing animations.
 This enemy has a floating effect similar to rm2k3's.
 
 ####Breath Control: _speedScale,xScale,yScale_
-This modifies the Enemy's breathing animation. The default values are: Breath Control: 50,5,25
+This modifies the Enemy's breathing animation.  
+The default values are: Breath Control: 50,5,25  
 _speedScale_ is the speed of the animation. Higher values mean faster breathing.  
 _xScale_ is how far the enemy is allow to squash and stretch width-wise.  
 _yScale_ is how far the enemy is allow to squash and stretch height-wise.  
