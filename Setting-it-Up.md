@@ -8,7 +8,7 @@ You should also put this plugin below any others that modify the Battle System i
 
 Start a battle. If the enemies are bouncing up and down, congratulations! If not, please refer to the top of the page.
 
-###  The Parameters*
+###  The Parameters
 
 Animated Enemies has several Parameters that control how the plugin behaves, to understand what each of them do, please refer to the Parameters page.
 
