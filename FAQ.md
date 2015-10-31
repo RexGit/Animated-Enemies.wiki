@@ -3,10 +3,10 @@ Hi! I go by Rexal. I'm just a guy who decided to sit down and make a plugin, and
 ####Does this work with x?
 It should work fine with any plugin that doesn't change anything to do with how the enemies look or act.
 ####The enemies aren't moving!
-Name the file _animatedSVEnemies.js_.
+Name the plugin _animatedSVEnemies.js_.
 ####Your note tags aren't working!
 Make sure that you wrote them out correctly. For now, **the capital letters matter.**
 ####Is this side view only?
 Nope! It'll also work just fine in Front View.
 ####How come you edit/upload things so much?
-I'm dyslexic! I'm not kidding, either. I've just gotten good at catching my mistakes.
+I'm dyslexic! I'm not kidding, either. I've just gotten good at catching my mistakes. The squiggly red line that pops up whenever I make a mistake helps too.
