@@ -21,7 +21,7 @@ This Enemy will use collapse animations regardless of parameter settings.
 This Enemy will not use collapse animations regardless of parameter settings.
 
 ####SV Motion: _motion_
-The enemy will use this motion when attacking.
+The enemy will use this [[motion|motion]] when attacking.
 
 ####SV Weapon: _id_
 The enemy will attack with the weapon using the weapon id specified.
