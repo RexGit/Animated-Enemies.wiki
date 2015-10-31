@@ -6,3 +6,5 @@ It should work fine with any plugin that doesn't change anything to do with how 
 Name the file _animatedSVEnemies.js_.
 ####Your note tags aren't working!
 Make sure that you wrote them out correctly. For now, **the capital letters matter.**
+####Is this side view only?
+Nope! It'll also work just fine in Front View.
