@@ -14,9 +14,9 @@ Animated Enemies has several Parameters that control how the plugin behaves, to 
 
 Animated Enemies allows you to write special note tags in the enemy's note box that give you even more control over the enemies. There are three types of note tags:
 
-[General Enemies|note-tags#general-enemies]]  
-[SV Enemies|note-tags#sv-enemies]]  
-[Static Enemies|note-tags#static-enemies]]  
+[[General Enemies|note-tags#general-enemies]]  
+[[SV Enemies|note-tags#sv-enemies]]  
+[[Static Enemies|note-tags#static-enemies]]  
 
 
 ###  The Patch
