@@ -2,12 +2,13 @@
 
 Before we begin, please make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the RAW or the Zip. Thank you.  
 
+You should also put this plugin below any others that modify the Battle System in any way.
+
 * **How to know if you did it right**
 
 Start a battle. If the enemies are bouncing up and down, congratulations! If not, please refer to the top of the page.
 
 * **The Parameters**
-
 
 Animated Enemies has several Parameters that control how the plugin behaves, to understand what each of them do, please refer to the Parameters page.
 
