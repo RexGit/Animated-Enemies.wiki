@@ -1,5 +1,3 @@
-###  Setting it Up
-
 Before we begin, please make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the RAW or the Zip. Thank you.  
 
 You should also put this plugin below any others that modify the Battle System in any way.
