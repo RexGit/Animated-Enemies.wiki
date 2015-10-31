@@ -8,3 +8,5 @@ Name the file _animatedSVEnemies.js_.
 Make sure that you wrote them out correctly. For now, **the capital letters matter.**
 ####Is this side view only?
 Nope! It'll also work just fine in Front View.
+####How come you edit/upload things so much?
+I'm dyslexic! No, seriously.
