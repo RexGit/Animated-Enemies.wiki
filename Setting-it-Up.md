@@ -8,7 +8,7 @@ Start a battle. If the enemies are bouncing up and down, congratulations! If not
 
 ###  The Parameters
 
-Animated Enemies has several Parameters that control how the plugin behaves, to understand what each of them do, please refer to the [[Parameters|Parameters]] page.
+Animated Enemies has several Parameters that control how the plugin behaves, to understand what each of them do, refer to the [[Parameters|Parameters]] page.
 
 ###  Note Tags
 
