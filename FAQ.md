@@ -1,1 +1,8 @@
-TODO
+####Who made this crazy thing?
+Hi! I go by Rexal. I'm just a guy who decided to sit down and make a plugin, and then I kept adding to it until it became this crazy thing.
+####Does this work with x?
+It should work fine with any plugin that doesn't change anything to do with how the enemies look or act.
+####The enemies aren't moving!
+Name the file _animatedSVEnemies.js_.
+####Your note tags aren't working!
+Make sure that you wrote them out correctly. For now, **the capital letters matter.**
