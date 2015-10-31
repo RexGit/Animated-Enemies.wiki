@@ -6,37 +6,37 @@ All note tags go in the Enemy's note section.
 # General Enemies
 
 #### Enemy Scale : _amount_
-> Multiplies the size of the enemy by the amount.  
-> For example, Enemy Scale: 1.5 will make the enemy 1.5x larger than normal.
+Multiplies the size of the enemy by the amount.  
+For example, Enemy Scale: 1.5 will make the enemy 1.5x larger than normal.
 
 # [[SV Enemies|About-SV-Battlers]]
 
 ####[SV Animated]
-> Sets the enemy to use an SV Battler, if one exists for it. If not, it'll throw an error.
+Sets the enemy to use an SV Battler, if one exists for it. If not, it'll throw an error.
 
 ####[Collapse]
-> This Enemy will use collapse animations regardless of parameter settings.
+This Enemy will use collapse animations regardless of parameter settings.
 
 ####[No Collapse]
-> This Enemy will not use collapse animations regardless of parameter settings.
+This Enemy will not use collapse animations regardless of parameter settings.
 
 ####SV Motion: _motion_
-> The enemy will use this motion when attacking.
+The enemy will use this motion when attacking.
 
 ####SV Weapon: _id_
-> The enemy will attack with the weapon using the weapon id specified.
+The enemy will attack with the weapon using the weapon id specified.
 
 
 # [[Static Enemies|About-Static-Battlers]]
 
 ####[Breathless]
-> This enemy doesn't use breathing animations.
+This enemy doesn't use breathing animations.
 
 ####[Float]
-> This enemy has a floating effect similar to rm2k3's.
+This enemy has a floating effect similar to rm2k3's.
 
 ####Breath Control: _speedScale,xScale,yScale_
-> This modifies the Enemy's breathing animation. The default values are: Breath Control: 50,5,25
-> _speedScale_ is the speed of the animation. Higher values mean faster breathing.  
-> _xScale_ is how far the enemy is allow to squash and stretch width-wise.  
-> _yScale_ is how far the enemy is allow to squash and stretch height-wise.  
+This modifies the Enemy's breathing animation. The default values are: Breath Control: 50,5,25
+_speedScale_ is the speed of the animation. Higher values mean faster breathing.  
+_xScale_ is how far the enemy is allow to squash and stretch width-wise.  
+_yScale_ is how far the enemy is allow to squash and stretch height-wise.  
