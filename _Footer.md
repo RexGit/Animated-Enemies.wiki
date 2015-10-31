@@ -1,1 +1,1 @@
-_Animated Enemies is a plugin created for RPG Maker MV by Rexal. You're free to use this in your projects and I don't particularly care if you credit me or not, but **do not claim this as your own**_ 
+_Animated Enemies is a plugin created for RPG Maker MV by **Rexal**. You're free to use this in your projects and I don't particularly care if you credit me or not, but **do not claim this as your own**_ 
