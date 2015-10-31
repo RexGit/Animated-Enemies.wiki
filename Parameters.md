@@ -12,7 +12,7 @@ After your party's defeat, the enemies using SV Battlers will play their victory
 ### SV Enemies Collapse
 
 Traditionally in RPG Maker (and most JRPGs), when an enemy is killed, they fade away into nothingness. By default, enemies using SV Battlers do not. Set this to true if you'd rather they did.  
-To change the Collapse settings, just add it as a trait.  
+To change the Collapse settings, just add the "Collapse Effect" trait.  
 
 ### Scale Statics By Distance
 
