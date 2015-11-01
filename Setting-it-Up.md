@@ -2,6 +2,9 @@ First, make sure that the plugin(not the patch) is named **animatedSVEnemies.js*
 
 You should also put this plugin below any others that modify the Battle System in any way.
 
+After you enable the plugin in the manager, remember to _save_. MV doesn't recognize that a plugin is on until a certain file is updated with a list of enabled plugins. When you save, that list is updated.
+
+
 ###  How to know if you did it right
 
 Start a battle. If the enemies are bouncing up and down, congratulations! If not, please refer to the top of the page.
