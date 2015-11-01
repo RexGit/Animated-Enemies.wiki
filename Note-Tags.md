@@ -9,7 +9,7 @@ All note tags go in the Enemy's note section.
 Multiplies the size of the enemy by the amount.  
 For example, Enemy Scale: 1.5 will make the enemy 1.5x larger than normal.
 
-# [[SV Enemies|About-SV-Battlers]]
+# [[SV Battlers|About-SV-Battlers]]
 
 ####[SV Animated]
 Sets the enemy to use an SV Battler, if one exists for it. If not, it'll throw an error.
@@ -27,7 +27,7 @@ The enemy will use this [[motion|motions]] when attacking.
 The enemy will attack with the weapon using the weapon id specified.
 
 
-# [[Static Enemies|About-Static-Battlers]]
+# [[Static Battlers|About-Static-Battlers]]
 
 ####[Breathless]
 This enemy doesn't use breathing animations.
