@@ -1,5 +1,4 @@
 Animated Enemies offers a variety of note tags to allow you to further customize individual enemies.  
-#### Note tags are case-sensitive.
 
 All note tags go in the Enemy's note section.
 
