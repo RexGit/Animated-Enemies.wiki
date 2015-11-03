@@ -1,4 +1,6 @@
-First, make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the [Raw](https://raw.githubusercontent.com/RexGit/Animated-Enemies/master/js/plugins/animatedSVEnemies.js) or the [Demo](https://github.com/RexGit/Animated-Enemies/archive/master.zip). 
+First, make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the [plugin itself](https://raw.githubusercontent.com/RexGit/Animated-Enemies/master/js/plugins/animatedSVEnemies.js) or the [demo](https://github.com/RexGit/Animated-Enemies/archive/master.zip). 
+
+You can get the Yanfly patch [here](https://raw.githubusercontent.com/RexGit/Animated-Enemies/master/js/plugins/animatedSVEnemiesYanflyEnginePatch.js)
 
 You should also put this plugin below any others that modify the Battle System in any way.
 
