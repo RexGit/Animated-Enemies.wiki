@@ -1,4 +1,4 @@
-First, make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the [RAW](https://raw.githubusercontent.com/RexGit/Animated-Enemies/master/js/plugins/animatedSVEnemies.js) or the [ZIP](https://github.com/RexGit/Animated-Enemies/archive/master.zip). 
+First, make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the [Raw](https://raw.githubusercontent.com/RexGit/Animated-Enemies/master/js/plugins/animatedSVEnemies.js) or the [Demo](https://github.com/RexGit/Animated-Enemies/archive/master.zip). 
 
 You should also put this plugin below any others that modify the Battle System in any way.
 
