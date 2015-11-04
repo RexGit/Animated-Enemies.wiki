@@ -6,6 +6,7 @@ You should also put this plugin below any others that modify the Battle System i
 
 After you enable the plugin in the manager, remember to _save_. MV doesn't recognize that a plugin is on until a certain file is updated with a list of enabled plugins. When you save, that list is updated.
 
+*When using the Yanfly patch, make sure that it's _below_ the main patch!*
 
 ###  How to know if you did it right
 
