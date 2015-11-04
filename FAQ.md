@@ -15,3 +15,5 @@ I'm also kinda forgetful at times...
 Nope!
 ####The SV Battlers aren't clickable!
 Make sure that you have the Yanfly Patch enabled and that it's placed below the main plugin.
+####The State Icons aren't showing!
+SV Battlers use [SV] Overlays instead of icons.
