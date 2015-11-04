@@ -13,3 +13,5 @@ I'm dyslexic! I'm not kidding, either. I've just gotten good at catching my mist
 I'm also kinda forgetful at times...
 ####Do I still need to set Flash Target to true in Yanfly's Core Engine?
 Nope!
+####The SV Battlers aren't clickable!
+Make sure that you have the Yanfly Patch enabled and that it's placed below the main plugin.
