@@ -1,55 +1,55 @@
 By Default, RPG Maker MV uses these Motions:  
   
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/walk.gif)
- walk - Ready Animation  
+ walk
   
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/wait.gif)
- wait - The Idle Animation
+ wait
   
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/chant.gif)
- chant - Magic Ready animation  
+ chant
    
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/guard.gif)
- guard - The Guard Animation  
+ guard
     
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/damage.gif)
- damage - Damage Animation  
+ damage
      
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/evade.gif)
- evade - Miss! Animation  
+ evade
       
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/thrust.gif)
- thrust - Stabbing Animation  
+ thrust
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/swing.gif)
- swing - Swinging Animation  
+ swing
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/missile.gif)
- missile - Shooting Animation  
+ missile
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/skill.gif)
- skill - Physical Skill Use Animation  
+ skill 
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/spell.gif)
- spell - Magical Skill Use Animation  
+ spell
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/item.gif)
- item - Item Use Animation  
+ item
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/escape.gif)
- escape - Escape Animation  
+ escape
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/victory.gif)
- victory - Victory Animation  
+ victory
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/dying.gif)
- dying - The "Danger" Animation  
+ dying
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/dying.gif)
- abnormal - The State Affected Animation  
+ abnormal 
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/sleep.gif)
- sleep - The Sleeping Animation  
+ sleep
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/dead.gif)
- dead - The Dead Animation  
+ dead
