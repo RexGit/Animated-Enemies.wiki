@@ -23,8 +23,8 @@ This Enemy will not use collapse animations regardless of parameter settings.
 The enemy will use this [[motion|motions]] when attacking.
 
 ####SV Weapon: _id_
-The enemy will attack with the weapon using the weapon id specified.
-
+The enemy will attack with the weapon using the weapon with the id(found in the database) specified.
+So for example, using starting a new project and using SV Weapon: 3 would have the enemy use a cane.
 
 # [[Static Battlers|About-Static-Battlers]]
 
