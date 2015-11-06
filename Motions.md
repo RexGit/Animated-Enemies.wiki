@@ -1,12 +1,12 @@
 By Default, RPG Maker MV uses these Motions:  
   
- ![](https://github.com/RexGit/Animated-Enemies/wiki/img/walk.gif)  
+ ![](https://github.com/RexGit/Animated-Enemies/wiki/img/walk.gif)
  walk - Ready Animation  
   
- ![](https://github.com/RexGit/Animated-Enemies/wiki/img/wait.gif)  
+ ![](https://github.com/RexGit/Animated-Enemies/wiki/img/wait.gif)
  wait - The Idle Animation
   
- ![](https://github.com/RexGit/Animated-Enemies/wiki/img/chant.gif)   
+ ![](https://github.com/RexGit/Animated-Enemies/wiki/img/chant.gif)
  chant - Magic Ready animation  
    
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/guard.gif)
@@ -24,13 +24,13 @@ By Default, RPG Maker MV uses these Motions:
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/swing.gif)
  swing - Swinging Animation  
        
- ![](https://github.com/RexGit/Animated-Enemies/wiki/img/shoot.gif)
+ ![](https://github.com/RexGit/Animated-Enemies/wiki/img/missile.gif)
  missile - Shooting Animation  
        
- ![](https://github.com/RexGit/Animated-Enemies/wiki/img/missile.gif)
+ ![](https://github.com/RexGit/Animated-Enemies/wiki/img/skill.gif)
  skill - Physical Skill Use Animation  
        
- ![](https://github.com/RexGit/Animated-Enemies/wiki/img/skill.gif)
+ ![](https://github.com/RexGit/Animated-Enemies/wiki/img/spell.gif)
  spell - Magical Skill Use Animation  
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/item.gif)
@@ -53,5 +53,3 @@ By Default, RPG Maker MV uses these Motions:
        
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/dead.gif)
  dead - The Dead Animation  
-
-GIFs coming soon!
