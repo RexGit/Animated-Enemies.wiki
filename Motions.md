@@ -1,11 +1,11 @@
 By Default, RPG Maker MV uses these Motions:  
     
 
- ![](https://github.com/RexGit/Animated-Enemies/wiki/img/wait.gif)
- wait
-
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/walk.gif)
  walk
+
+ ![](https://github.com/RexGit/Animated-Enemies/wiki/img/wait.gif)
+ wait
   
  ![](https://github.com/RexGit/Animated-Enemies/wiki/img/chant.gif)
  chant
