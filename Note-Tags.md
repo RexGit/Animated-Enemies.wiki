@@ -30,11 +30,11 @@ So for example, starting a new project and using SV Weapon: 3 would have the ene
 multiplies the size of the weapon by this amount.
 	 
 ####SV Weapon Anchor: x,y
-sets the weapon's anchor point to this.
+sets the weapon's anchor point to this. This is useful if the weapon doesn't line up with the sprite.
 By default, it's set to .5,1
   
 ####SV Anchor: x,y
-Sets the battler's anchor point to this.
+Sets the battler's anchor point to this. This is useful if the SV Battler appears to be floating.
   
 
 # [[Static Battlers|About-Static-Battlers]]
