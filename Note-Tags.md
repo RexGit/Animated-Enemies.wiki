@@ -24,7 +24,18 @@ The enemy will use this [[motion|motions]] when attacking.
 
 ####SV Weapon: _id_
 The enemy will attack with the weapon using the weapon with the id(found in the database) specified.
-So for example, using starting a new project and using SV Weapon: 3 would have the enemy use a cane.
+So for example, starting a new project and using SV Weapon: 3 would have the enemy use a cane.
+
+####SV Weapon Scale: _amount_
+multiplies the size of the weapon by this amount.
+	 
+####SV Weapon Anchor: x,y
+sets the weapon's anchor point to this.
+By default, it's set to .5,1
+  
+####SV Anchor: x,y
+Sets the battler's anchor point to this.
+  
 
 # [[Static Battlers|About-Static-Battlers]]
 
