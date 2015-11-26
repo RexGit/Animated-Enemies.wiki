@@ -10,7 +10,7 @@ For example, Enemy Scale: 1.5 will make the enemy 1.5x larger than normal.
 
 # [[SV Battlers|About-SV-Battlers]]
 
-####[SV Animated] (LEGACY)
+####[SV Animated] LEGACY
 Sets the enemy to use an SV Battler, if one exists for it. If not, it'll throw an error.
 
 #### SV Sprite: _sprite_
