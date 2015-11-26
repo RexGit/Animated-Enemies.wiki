@@ -10,8 +10,11 @@ For example, Enemy Scale: 1.5 will make the enemy 1.5x larger than normal.
 
 # [[SV Battlers|About-SV-Battlers]]
 
-####[SV Animated]
+####[SV Animated] ##LEGACY
 Sets the enemy to use an SV Battler, if one exists for it. If not, it'll throw an error.
+
+#### SV Sprite: _sprite_
+Sets the enemy to use the specified SV Battler. You don't need a matching battler in either enemy folders with this tag.
 
 ####[Collapse]
 This Enemy will use collapse animations regardless of parameter settings.
