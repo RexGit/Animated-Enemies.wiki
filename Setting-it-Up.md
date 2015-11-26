@@ -1,12 +1,8 @@
 First, make sure that the plugin(not the patch) is named **animatedSVEnemies.js** and that you downloaded the [plugin itself](https://raw.githubusercontent.com/RexGit/Animated-Enemies/master/js/plugins/animatedSVEnemies.js) or the [demo](https://github.com/RexGit/Animated-Enemies/archive/master.zip). 
 
-You can get the Yanfly patch [here](https://raw.githubusercontent.com/RexGit/Animated-Enemies/master/js/plugins/animatedSVEnemiesYanflyEnginePatch.js)
-
 You should also put this plugin below any others that modify the Battle System in any way.
 
 After you enable the plugin in the manager, remember to _save_. MV doesn't recognize that a plugin is on until a certain file is updated with a list of enabled plugins. When you save, that list is updated.
-
-#####When using the Yanfly patch, make sure that it's _below_ the main plugin in the plugin manager!
 
 ###  How to know if you did it right
 
@@ -27,4 +23,4 @@ Animated Enemies allows you to write special note tags in the enemy's note box t
 
 ###  The Patch
 
-Animated Enemies also includes a patch to support the popular Yanfly Engine Plugins. It won't break your game if you decide not to use it, but you'll miss out on some of the YEP features.
+There is no more Yanfly patch. Don't ask for it, because I'm not going to bother with it anymore.
